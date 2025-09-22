@@ -1,0 +1,3 @@
+/* Darwin build settings for Bibel */
+PRODUCT_BUNDLE_IDENTIFIER = com.philo.app
+SWIFT_VERSION = 6.0

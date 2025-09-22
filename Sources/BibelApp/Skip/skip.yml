@@ -1,0 +1,8 @@
+app:
+  id: com.philo.app
+  name: BibelApp
+android:
+  minSdk: 28
+  targetSdk: 34
+ios:
+  minOS: 16.0

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "299954195853",
+    "project_id": "bibel-b2797",
+    "storage_bucket": "bibel-b2797.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:299954195853:android:83bbada6af962bafcf01c4",
+        "android_client_info": {
+          "package_name": "Coptic.Sundayschool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ4MkiQJxEJB2jjhQPN_kLMwEYwwPnDRE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
