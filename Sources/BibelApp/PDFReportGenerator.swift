@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import PDFKit
 
 struct PDFReportGenerator {
@@ -33,3 +34,4 @@ struct PDFReportGenerator {
         }
     }
 }
+#endif

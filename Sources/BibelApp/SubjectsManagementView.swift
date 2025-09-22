@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 
@@ -355,3 +356,4 @@ struct ToastView: View {
         .padding(.bottom, 30)
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import Foundation
 import UserNotifications
 import FirebaseFirestore
@@ -192,3 +193,4 @@ class WeeklyNotificationManager {
         }
     }
 }
+#endif

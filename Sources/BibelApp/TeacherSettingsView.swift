@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseAuth
 import FirebaseFirestore
@@ -420,3 +421,4 @@ struct VisibleOTPTextField: View {
         }
     }
 }
+#endif

@@ -1,15 +1,11 @@
 import XCTest
-import OSLog
 import Foundation
 @testable import BibelApp
 
-let logger: Logger = Logger(subsystem: "BibelApp", category: "Tests")
-
-@available(macOS 13, *)
 final class BibelAppTests: XCTestCase {
 
     func testBibelApp() throws {
-        logger.log("running testBibelApp")
+        print("running testBibelApp")
         XCTAssertEqual(1 + 2, 3, "basic test")
     }
 
@@ -25,3 +21,14 @@ final class BibelAppTests: XCTestCase {
 struct TestData : Codable, Hashable {
     var testModuleName: String
 }
+
+#if !os(macOS)
+extension BibelAppTests {
+    static var allTests: [(String, (BibelAppTests) -> () throws -> Void)] {
+        [
+            ("testBibelApp", testBibelApp),
+            ("testDecodeType", testDecodeType)
+        ]
+    }
+}
+#endif

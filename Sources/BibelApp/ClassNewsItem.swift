@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 import FirebaseAuth
@@ -426,3 +427,4 @@ private struct CNBackButton: View {
         .accessibilityLabel("Zurück")
     }
 }
+#endif

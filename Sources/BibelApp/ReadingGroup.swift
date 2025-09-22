@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 // DATEI: ChurchReadingAppView.swift
 
 import SwiftUI
@@ -657,3 +658,4 @@ fileprivate struct CardBackground: ViewModifier {
 fileprivate extension View {
     func cardBackground() -> some View { self.modifier(CardBackground()) }
 }
+#endif

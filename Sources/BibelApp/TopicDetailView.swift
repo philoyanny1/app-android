@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import AVFoundation
 import PDFKit
@@ -1060,3 +1061,4 @@ struct EnhancedPDFKitView: UIViewRepresentable {
     }
     func updateUIView(_ uiView: PDFView, context: Context) {}
 }
+#endif

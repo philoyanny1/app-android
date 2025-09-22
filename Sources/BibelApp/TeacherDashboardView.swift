@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 import FirebaseAuth
@@ -553,3 +554,4 @@ struct WaveShape: Shape {
         return path
     }
 }
+#endif

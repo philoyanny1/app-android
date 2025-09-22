@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 import FirebaseAuth
@@ -455,3 +456,4 @@ struct AddNewsView: View {
         }
     }
 }
+#endif

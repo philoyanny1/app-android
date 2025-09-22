@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseAuth
 import FirebaseFirestore
@@ -431,3 +432,4 @@ class UserSession: ObservableObject {
         }
     }
 }
+#endif

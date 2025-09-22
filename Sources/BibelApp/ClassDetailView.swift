@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 import FirebaseAuth
@@ -1656,3 +1657,4 @@ struct UploadProgressView: View {
         .transition(.opacity)
     }
 }
+#endif

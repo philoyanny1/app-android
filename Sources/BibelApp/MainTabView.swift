@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 // DATEI: MainTabView.swift
 
 import SwiftUI
@@ -227,3 +228,4 @@ fileprivate struct CustomGlassTabBar: View {
         .padding(.horizontal, outerHPadding)
     }
 }
+#endif

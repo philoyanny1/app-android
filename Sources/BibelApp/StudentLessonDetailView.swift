@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 
@@ -532,3 +533,4 @@ struct StudentLessonDetailView: View {
             }
     }
 }
+#endif

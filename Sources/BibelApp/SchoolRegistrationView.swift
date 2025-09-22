@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseAuth
 import FirebaseFirestore
@@ -534,3 +535,4 @@ struct GlassGroupBox<Content: View>: View {
         )
     }
 }
+#endif

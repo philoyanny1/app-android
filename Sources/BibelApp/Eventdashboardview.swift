@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 //
 //  FirebaseCollections.swift
 //  BibelApp
@@ -2180,4 +2181,4 @@ private struct UploadOverlay: View {
         }
     }
 }
-
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 
@@ -582,3 +583,4 @@ struct ModernTopicCard: View {
         .contentShape(Rectangle())
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 
@@ -88,3 +89,4 @@ struct AttendanceView: View {
         }
     }
 }
+#endif

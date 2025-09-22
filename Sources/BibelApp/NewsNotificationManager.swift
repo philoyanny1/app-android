@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 //
 //  NewsNotificationManager.swift
 //  BibelApp
@@ -65,3 +66,4 @@ class NewsNotificationManager {
             }
     }
 }
+#endif
