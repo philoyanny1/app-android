@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 //
 //  SpecialFeature.swift
 //  BibelApp
@@ -58,3 +59,4 @@ struct SpecialFeaturesListView: View {
         .navigationBarTitleDisplayMode(.inline)
     }
 }
+#endif

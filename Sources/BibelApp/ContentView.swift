@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 
 struct ContentView: View {
@@ -38,3 +39,4 @@ struct LoadingView: View {
         }
     }
 }
+#endif

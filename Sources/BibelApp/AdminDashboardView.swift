@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 //
 //  AdminDashboardView.swift
 //  BibelApp
@@ -1532,3 +1533,4 @@ extension View {
 extension Color {
     static let systemGroupedBackground = Color(.systemGroupedBackground)
 }
+#endif

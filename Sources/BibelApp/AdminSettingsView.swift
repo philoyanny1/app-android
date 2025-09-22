@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 
@@ -474,3 +475,4 @@ struct SettingsRow: View {
         // .contentShape(Rectangle()) // bewusst weggelassen (Skip)
     }
 }
+#endif

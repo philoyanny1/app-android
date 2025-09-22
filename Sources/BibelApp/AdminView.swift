@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 import FirebaseAuth
@@ -1373,4 +1374,4 @@ func hapticFeedback(_ style: UIImpactFeedbackGenerator.FeedbackStyle) {
     let generator = UIImpactFeedbackGenerator(style: style)
     generator.impactOccurred()
 }
-
+#endif

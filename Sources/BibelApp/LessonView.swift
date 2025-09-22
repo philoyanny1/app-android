@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 
@@ -156,3 +157,4 @@ struct LessonView: View {
         presentationMode.wrappedValue.dismiss()
     }
 }
+#endif

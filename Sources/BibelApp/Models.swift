@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import Foundation
 
 struct ClassInfo: Identifiable {
@@ -112,3 +113,4 @@ struct LessonTopic: Identifiable {
         self.isVisible = false // Default to false for backward compatibility
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 import Foundation
@@ -121,7 +122,7 @@ struct AdminClassDetailView: View {
             Alert(
                 title: Text("Schüler löschen"),
                 message: Text("Möchten Sie den Schüler wirklich löschen?"),
-                primaryButton: Alert.Button.destructive(Text("Löschen")) { ... }, {
+                primaryButton: Alert.Button.destructive(Text("Löschen")) {
                     if let studentId = itemToDelete {
                         deleteStudentById(studentId)
                     }
@@ -663,3 +664,4 @@ struct AdminClassDetailView: View {
     
     @Namespace private var namespace: Namespace.ID
 }
+#endif

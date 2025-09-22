@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 
 #if !SKIP
@@ -133,4 +134,5 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         orientationLock
     }
 }
+#endif
 #endif

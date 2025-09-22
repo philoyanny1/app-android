@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 import FirebaseAuth
@@ -668,4 +669,5 @@ struct AttachmentPicker: UIViewControllerRepresentable {
         }
     }
 }
+#endif
 #endif

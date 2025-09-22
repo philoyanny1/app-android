@@ -9,14 +9,11 @@ let package = Package(
     .library(name: "BibelApp", targets: ["BibelApp"])
   ],
   dependencies: [
-    // Skip Plugin mit 1.x:
     .package(url: "https://source.skip.tools/skip.git", from: "1.6.0"),
-
-    // Diese Repos haben (manchmal) nur 0.x – deshalb Bereich erlauben:
     .package(url: "https://source.skip.tools/skip-ui.git", "0.0.0"..<"2.0.0"),
     .package(url: "https://source.skip.tools/skip-foundation.git", "0.0.0"..<"2.0.0"),
     .package(url: "https://source.skip.tools/skip-model.git", "0.0.0"..<"2.0.0"),
-    .package(url: "https://source.skip.tools/skip-firebase.git", exact: "0.12.1"),
+    .package(url: "https://source.skip.tools/skip-firebase.git", exact: "0.12.1")
   ],
   targets: [
     .target(
@@ -28,10 +25,31 @@ let package = Package(
         .product(name: "SkipFirebaseAuth", package: "skip-firebase"),
         .product(name: "SkipFirebaseFirestore", package: "skip-firebase"),
         .product(name: "SkipFirebaseMessaging", package: "skip-firebase"),
-        .product(name: "SkipFirebaseStorage", package: "skip-firebase"),
+        .product(name: "SkipFirebaseStorage", package: "skip-firebase")
       ],
-      resources: [.process("Resources")],
-      plugins: [.plugin(name: "skipstone", package: "skip")]
+      exclude: [
+        "GoogleService-Info.plist",
+        "Info.plist",
+        "CertificateSigningRequest.certSigningRequest",
+        "BibelApp.entitlements"
+      ],
+      resources: [
+        .process("Resources"),
+        .process("PaschaReading.json")
+      ],
+      plugins: [
+        .plugin(name: "skipstone", package: "skip")
+      ]
+    ),
+    .testTarget(
+      name: "BibelAppTests",
+      dependencies: ["BibelApp"],
+      exclude: [
+        "Skip"
+      ],
+      resources: [
+        .process("Resources")
+      ]
     )
   ]
 )

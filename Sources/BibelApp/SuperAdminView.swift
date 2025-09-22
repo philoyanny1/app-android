@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 
@@ -273,3 +274,4 @@ struct AdminSchoolAccessView: View {
             }
     }
 }
+#endif

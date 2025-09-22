@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 //
 //  FeatureManagementViewModel.swift
 //  BibelApp
@@ -154,3 +155,4 @@ struct FeatureManagementView: View {
         })
     }
 }
+#endif

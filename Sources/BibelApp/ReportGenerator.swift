@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import UIKit
 import PDFKit
 
@@ -397,3 +398,4 @@ class ReportGenerator {
         return formatter.string(from: date)
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 //
 //  SchoolDataView.swift
 //  BibelApp
@@ -652,3 +653,4 @@ struct SchoolDataView_Previews: PreviewProvider {
         }
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 //
 //  UserNotification.swift
 //  BibelApp
@@ -16,6 +17,4 @@ func listAllPendingNotifications() {
         print("Anzahl geplanter Benachrichtigungen: \(requests.count)")
     }
 }
-
-// Rufe die Funktion an einer passenden Stelle auf:
-listAllPendingNotifications()
+#endif

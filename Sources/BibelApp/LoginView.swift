@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseAuth
 import FirebaseFirestore
@@ -958,3 +959,4 @@ struct ModernResetPasswordView: View {
         }
     }
 }
+#endif

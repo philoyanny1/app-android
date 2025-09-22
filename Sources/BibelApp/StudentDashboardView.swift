@@ -1,3 +1,4 @@
+#if canImport(SwiftUI)
 import SwiftUI
 import FirebaseFirestore
 import FirebaseAuth
@@ -858,3 +859,4 @@ struct FloatingActionButton: View {
         }
     }
 }
+#endif
